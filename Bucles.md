@@ -102,9 +102,9 @@ numeros.forEach((numero) => {
 Como desventaja, hay que señalar que no se puede incluir instrucciones para detener (_break_ o _continue_) como en los bucles _for_ o _while_.
 
 
-# Mas información  (accedido en 30/07/2024)
+# Mas información
 
-Más explicaciones, ejemplos y errores que se pueden cometer podemos encontrar en estas páginas:
+Más explicaciones, ejemplos y errores que se pueden cometer podemos encontrar en estas páginas (accedido en 30/07/2024):
 
 https://www.freecodecamp.org/espanol/news/javascript-bucles-explicados-for-while-loops/
 
