@@ -69,4 +69,12 @@ const b = 20;
 
 Utilizaremos _const_ para valores que no deberían cambiar, mientras que _let_ es útil cuando se necesita modificar el valor de una variable. Por último, _var_ es menos común debido a sus comportamientos con el hoisting.
 
-# Más información (accedido en 30/07/2024)
+# Más información 
+
+Para profundizar en este tema, puedes encontrar más información con buenos ejemplos en las siguientes páginas web (accedidos en 30/07/2024):
+
+https://www.freecodecamp.org/espanol/news/var-let-y-const-cual-es-la-diferencia/
+
+https://es.javascript.info/var
+
+
