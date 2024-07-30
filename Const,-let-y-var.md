@@ -6,6 +6,8 @@ Veamos las diferencias según el alcance (scope en inglés), mutabilidad y hoist
 
 ## Var
 
+_var_ es la palabra clave más antigua para declarar una variable en JavaScript. Veamos sus caracteristicas:
+
 1. Alcance: Las variables declaradas con _var_ tienen alcance de función o global, dependiendo de dónde se declaren (Si se declara dentro de una función, la variable es local a esa función. Si se declara fuera de cualquier función, es global).
 
 2. Hoisting:  Las declaraciones son elevadas, se permite el acceso antes de la declaración, pero será _undefined_ si se accede antes de la inicialización.
@@ -76,5 +78,10 @@ Para profundizar en este tema, puedes encontrar más información con buenos eje
 https://www.freecodecamp.org/espanol/news/var-let-y-const-cual-es-la-diferencia/
 
 https://es.javascript.info/var
+
+https://medium.com/winkhostinglatam/javascript-cu%C3%A1les-son-las-diferencias-entre-var-let-y-const-711c23408be7
+
+https://www.geeksforgeeks.org/difference-between-var-let-and-const-keywords-in-javascript/
+
 
 
