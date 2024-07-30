@@ -65,7 +65,8 @@ const b = 20;
 
 4. Inicialización: Las variables _const_ deben ser inicializadas en el momento de la declaración.
 
-## Conclusiones
+# Conclusiones
 
 Utilizaremos _const_ para valores que no deberían cambiar, mientras que _let_ es útil cuando se necesita modificar el valor de una variable. Por último, _var_ es menos común debido a sus comportamientos con el hoisting.
 
+# Más información (accedido en 30/07/2024)
