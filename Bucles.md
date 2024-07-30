@@ -1,12 +1,11 @@
 # ¿Qué tipo de bucles hay en JS?
 
-En JavaScript, existen varios tipos de bucles (loops en inglés) que permiten ejecutar un bloque de código repetidamente hasta que se cumpla una condición específica. Cuando sabemos de antemano cuantas veces hay que iterar, utilizaremos "for" y si no sabemos, entonces utilizaremos "while". Al final de este apartado, veremos otra opción compacta. Hay que tener cuidado con los bucles infinitos y con no exceder los límites del array.
-
+En JavaScript, existen varios tipos de bucles (loops en inglés) que permiten ejecutar un bloque de código repetidamente hasta que se cumpla una condición específica. Cuando sabemos de antemano cuantas veces hay que iterar, utilizaremos "for" y si no sabemos, entonces utilizaremos "while". Al final de este apartado, veremos otra opción más compacta. Atención! Hay que tener cuidado con los bucles infinitos y con no exceder los límites del array.
 
 ## For
 Los tipos más comunes de bucles con _for_ son:
 
-1. _for_ clásico: Consiste en tres partes: inicialización, condición y actualización (empezando con i igual a 0, cada iteración suma 1 mientras sea menor que 10.
+1. _for_ clásico: Consiste en tres partes: inicialización, condición y actualización (empezando con _i_ igual a _0_, cada iteración suma _1_ mientras sea menor que _10_.
 
 ```
 for (let i = 0; i < 10; i++) {
@@ -14,7 +13,7 @@ for (let i = 0; i < 10; i++) {
 }
 ```
 
-Si calculamos mal, tendremos una salida inesperada. En el siguiente ejemplo, hemos puesto la condición mal y ocurre lo siguiente:
+Si ponemos mal la condición, tendremos una salida inesperada. En el siguiente ejemplo, hemos puesto la condición mal (menor o igual, en vez de menor) y ocurre lo siguiente: cuando _i=3_, no existe _arr[3]_, recuerda que empieza desde _0_).
 
 ```
     var arr = [ 1, 2, 3 ];
@@ -37,7 +36,7 @@ for (let elemento in miArray) {
 }
 ```
 
-Otro ejemplo, iterando en un objeto. escribiremos en pantalla clave y su valor:
+Otro ejemplo, iterando en un objeto. Escribiremos en pantalla clave y su valor:
 
 ```
 const persona = {
@@ -61,7 +60,7 @@ for (let elemento of miArray) {
 ## While
 Los tipos más comunes de bucles con _while_ son:
 
-1. _while_ clásico: cuando no se conoce de antemano el número de iteraciones utilizaremos while. Continúa ejecutándose mientras la condición especificada sea verdadera. En el siguiente ejemplo, se ejecutará el código hasta que i alcance el valor 10.
+1. _while_ clásico: cuando no se conoce de antemano el número de iteraciones utilizaremos _while_. Continúa ejecutándose el bloque de código mientras la condición especificada sea verdadera. En el siguiente ejemplo, se ejecutará el código hasta que _i_ alcance el valor _10_.
 
 ```
 let i = 0;
@@ -71,7 +70,7 @@ while (i < 10) {
 }
 ```
 
-2- _do ... while: en este caso, primero ejecuta el código y luego continúa ejecutándose mientras la condición especificada sea verdadera. Esto quiere decir que por lo menos una vez se ejecutará el bloque de código.
+2- _do ... while_: en este caso, primero ejecuta el código y luego continúa ejecutándose mientras la condición especificada sea verdadera. Esto quiere decir que por lo menos una vez se ejecutará el bloque de código.
 ```
 let i = 0;
 do {
@@ -80,7 +79,7 @@ do {
 } while (i < 10);
 ```
 
-En el siguiente caso, sólo se ejecutaría una vez. Al llegar a _while_, no se cumple la condición:
+En el siguiente caso, sólo se ejecutaría una vez. Al llegar a _while_, no se cumple la condición y saldrá del bucle:
 ```
 let i = 15;
 do {
@@ -91,7 +90,7 @@ do {
 
 ## forEach
 
-_forEach_ es una manera compacta de iterar en un array. Como desventaja, hay que señalar que no se puede incluir instrucciones para detener (_break_ o _continue_) como en los bucles _for_ o _while_. Por ejemplo:
+_forEach_ es una manera compacta de iterar en un array. Por ejemplo:
 
 ```
 const numeros = [1, 2, 3, 4, 5];
@@ -100,7 +99,7 @@ numeros.forEach((numero) => {
   console.log(numero);
 });
 ```
-
+Como desventaja, hay que señalar que no se puede incluir instrucciones para detener (_break_ o _continue_) como en los bucles _for_ o _while_.
 
 
 # Mas información
