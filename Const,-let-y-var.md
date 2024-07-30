@@ -32,7 +32,7 @@ let b = 20;
 
 3. Reasignación y redefinición: Las variables _let_ pueden ser reasignadas, pero no redefinidas dentro del mismo bloque.
 
-4. Inicialización: Inicialización: Las variables _let_ no requieren inicialización inmediata.
+4. Inicialización: Las variables _let_ no requieren inicialización inmediata.
 
 ## Const
 
