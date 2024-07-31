@@ -19,15 +19,15 @@ Veamos cómo se crea la función de flecha que se llama _hello2. Entre paréntes
 Si no hay parámetros o son múltiples, es necesario poner los paréntesis. Si sólo hay un parámetro, se pueden omitir dichos paréntesis como en este ejemplo:
 
 ```
-const sumaDos = num => num + 2; // parentesis opcional
+const sumaDos = num => num + 2; // paréntesis opcional
 
-const sumaNumeros = (num1, num2) => num1 + num2; // parentesis necesaria
+const sumaNumeros = (num1, num2) => num1 + num2; // paréntesis necesaria
 console.log(sumaNumeros(1, 2));
 ```
 
-¿Qué pasa con "this"? 
+La función flecha no se utiliza para crear métodos ni constructores. ¿Qué pasa con la palabra reservada "this"? A diferencia de las funciones tradicionales, las funciones flecha no tienen su propio contexto de _this_. En su lugar, heredan el valor de _this_ del contexto donde fueron definidas.
 
-## Más información
+# Más información
 
 En las siguientes páginas (accedido el 30/07/2024) podemos encontrar una explicación clara, en inglés, sobre las funciones flecha. Diferentes ejemplos, fallos a evitar, etc. Además tienen opción de que pruebes y hagas cambios por tu cuenta, utilizando el editor y consola dentro del documento.
 
