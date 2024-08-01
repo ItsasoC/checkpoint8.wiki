@@ -1,4 +1,4 @@
-En estas páginas encontrarás información sobre JavaScript. Concretamente responderemos a las siguientes cuestiones:
+En estas páginas encontrarás diversa información sobre JavaScript. Concretamente responderemos a las siguientes cuestiones:
 
 ¿Qué tipo de bucles hay en JS?
 
