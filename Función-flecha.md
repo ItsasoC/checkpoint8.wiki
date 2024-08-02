@@ -31,6 +31,8 @@ La función flecha no se utiliza para crear métodos ni constructores. ¿Qué pa
 
 En las siguientes páginas (accedido el 30/07/2024) podemos encontrar una explicación clara, en inglés, sobre las funciones flecha. Diferentes ejemplos, fallos a evitar, etc. Además tienen opción de que pruebes y hagas cambios por tu cuenta, utilizando el editor y consola dentro del documento.
 
+![](https://github.com/ItsasoC/checkpoint8/blob/main/Wiki_images/Captura_try_it.png)
+
 https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Arrow_functions
 
 https://www.w3schools.com/js/js_arrow_function.asp
