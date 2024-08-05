@@ -33,10 +33,28 @@ Cuando el ejecutor obtiene el resultado, debe llamar a una de estas dos callback
 
 Cada promesa tiene los siguientes métodos:
 
-* .then(resolve):	Ejecuta la función callback resolve cuando la promesa se cumple.
-* .catch(reject):	Ejecuta la función callback reject cuando la promesa se rechaza.
-* .then(resolve,reject):	Método equivalente a las dos anteriores en el mismo .then().
-* .finally(end):	Ejecuta la función callback end tanto si se cumple como si se rechaza.
+* .then(resolve): Ejecuta la función callback resolve cuando la promesa se cumple.
+* .catch(reject): Ejecuta la función callback reject cuando la promesa se rechaza.
+* .then(resolve,reject): Método equivalente a las dos anteriores en el mismo .then().
+* .finally(end): Ejecuta la función callback end tanto si se cumple como si se rechaza.
+
+## Consumir promesas
+
+fetch("/robots.txt").then(function(response) {
+  /* Código a realizar cuando se cumpla la promesa */
+});
+
+Se usa la función fetch() que devuelve una promesa que se cumple cuando obtiene respuesta de la petición realizada y podemos hacer uso del método .catch() para actuar cuando se rechaza una promesa:
+
+```
+fetch("/mi_documento.txt")
+  .then(function(response) {
+    /* Código a realizar cuando se cumpla la promesa */
+  })
+  .catch(function(error) {
+    /* Código a realizar cuando se rechaza la promesa */
+  });
+```
 
 # Más información
 
