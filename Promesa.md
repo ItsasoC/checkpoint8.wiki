@@ -29,6 +29,15 @@ Cuando el ejecutor obtiene el resultado, debe llamar a una de estas dos callback
 * **Fulfilled, resuelto**: se ha completado con éxito.
 * **Rejected, rechazado**: ha habido un error.
 
+## Métodos de las promesas
+
+Cada promesa tiene los siguientes métodos:
+
+* .then(resolve):	Ejecuta la función callback resolve cuando la promesa se cumple.
+* .catch(reject):	Ejecuta la función callback reject cuando la promesa se rechaza.
+* .then(resolve,reject):	Método equivalente a las dos anteriores en el mismo .then().
+* .finally(end):	Ejecuta la función callback end tanto si se cumple como si se rechaza.
+
 # Más información
 
 Este documento está basado en los siguientes recursos en castellano y en inglés (accedidos el 03/08/2024):
